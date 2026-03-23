@@ -6,6 +6,7 @@ Bu yol haritası, Qwen 3.5 35B gibi büyük dil modellerini (LLM) Mojo programla
 
 ### 1.1. Mojo ve MAX SDK Kurulumu
 Mojo, donanım seviyesinde optimizasyon sağlayan bir dildir. MAX SDK ise bu modellerin GPU/CPU üzerinde en yüksek performansta çalışmasını sağlayan motoru (engine) içerir.
+*   **Windows Kullanıcıları İçin:** Mojo şu an için Windows üzerinde **WSL2 (Windows Subsystem for Linux)** üzerinden tam desteklenmektedir. Kurulum için önce bir Ubuntu dağıtımı kurulmalı, ardından Linux adımları izlenmelidir.
 *   **İşlem:** `uv` veya `pixi` aracılığıyla Mojo nightly ve MAX SDK'nın kurulması.
 *   **Hedef:** Düşük seviyeli kernel yazımı ve donanım uyumlu veri tipleri (FP8, INT4) için ortam hazırlığı.
 
