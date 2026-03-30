@@ -1,0 +1,23 @@
+[
+  {
+    "python_lib": "time",
+    "python_method": "perf_counter_ns",
+    "mojo_target": "std.time.perf_counter_ns",
+    "strategy": "N/A",
+    "estimated_speedup": 1.0
+  },
+  {
+    "python_lib": "builtins",
+    "python_method": "range",
+    "mojo_target": "range",
+    "strategy": "N/A",
+    "estimated_speedup": 1.0
+  },
+  {
+    "python_lib": "builtins",
+    "python_method": "print",
+    "mojo_target": "print",
+    "strategy": "N/A",
+    "estimated_speedup": 1.0
+  }
+]
